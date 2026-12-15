@@ -1,2 +1,25 @@
 # IMPMC_Spectroscopie
-Code de traitement Python pour les données spectrométrique UV-VIS
+Code Python pour le traitements et l'affichage des données spectroscopiques des différents appareils de l'IMPMC (UV-VIS, Raman, RPE, ...).
+
+Pour la spectroscopie portable un mode d'emploi est disponible à l'adresse suivante :
+https://hal.science/view/index/docid/5910110
+
+
+# Utilisation
+Les fichiers python dans le répertoire module doit être inclus dans le PATH python.
+Les codes sont plutôt pensez pour être exécuté dans des cellules spyder, mais des utilisations avec des notebook Jupyter ont déja été réalisé.
+
+L'idée général est de créer un fichier texte, avec des séparateur ";" qui contient le lien vers les fichiers ainsi que les options d'affichage et de correction souhaitez.
+Pour cela utiliser le mode create_input des main_spectroscopie.
+
+# Contribution
+Le code principale a été créé par Théo Caroff et amélioré ensuite par de nombreuse personne (voir contributeur).
+
+# Usage de l'IA
+Ces différent code ont initialement été développer sans utilisation d'outils d'IA, des corrections ont ensuite pu être apporté par l'IA, sans être bien tracé.
+
+
+# Licence
+Ce code est utilisable sans garantie sous la licence GPL-3.0.
+
+N'hésitez pas à me signaler tous les bugs que vous trouverez et vos suggestion d'amélioration.

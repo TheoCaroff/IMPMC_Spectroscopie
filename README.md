@@ -7,10 +7,12 @@ https://hal.science/view/index/docid/5910110
 
 # Utilisation
 Les fichiers python dans le répertoire module doit être inclus dans le PATH python.
-Les codes sont plutôt pensez pour être exécuté dans des cellules spyder, mais des utilisations avec des notebook Jupyter ont déja été réalisé.
+Les codes sont pensés pour être exécutés dans des cellules spyder, mais des utilisations avec des notebook Jupyter ont déja été réalisés.
 
-L'idée général est de créer un fichier texte, avec des séparateur ";" qui contient le lien vers les fichiers ainsi que les options d'affichage et de correction souhaitez.
+L'idée général est de créer un fichier texte, avec des séparateur ";", qui contient le chemin vers les fichiers ainsi que les options d'affichage et de correction souhaitées.
 Pour cela utiliser le mode create_input des main_spectroscopie.
+
+Ensuite lisez le fichier via le mode "input" et exécutez les cellules pour visualiser ou appliquer des corrections.
 
 # Contribution
 Le code principale a été créé par Théo Caroff et amélioré ensuite par de nombreuse personne (voir contributeur).

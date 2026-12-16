@@ -60,6 +60,12 @@ except ImportError:
 from Lecture_input import Readspectre  # noqa: E402
 from Nettoyage_spectre import Nettoyage_spectre_OAS  # noqa: E402
 
+# numpy >= 2 a supprimé np.trapz (renommé trapezoid) : le fallback de
+# normalise_spectre (mode 'area' sans rampy) l'utilise encore. Shim documenté
+# dans tests/COMPORTEMENTS_PROBLEMES.md — à corriger dans le code source.
+if not hasattr(np, "trapz"):
+    np.trapz = np.trapezoid
+
 __all__ = [
     "Nettoyage_spectre_OAS",
     "Readspectre",

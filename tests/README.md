@@ -24,6 +24,11 @@ python -m pytest tests/test_corrections_non_interactiques.py -v   # un seul fich
 - `test_spectro_portable.py` : corrections 6, -6, 66.
 - `test_cas_auxiliaires.py` : paramètres d'appel (Addition_Tr, valeurnorm,
   Dossier, DataExcel) et erreurs.
+- `test_nettoyage_raman.py` : Nettoyage_spectre_Raman (0, 1, 11, 2, 3, 31, 6,
+  66, 99, indice de polymérisation).
+- `test_nettoyage_rpe.py` : Nettoyage_spectre_RPE (0, 1, 2, 31, 32 en câblage,
+  4, 5, Facteur_g).
+- `tests/COMPORTEMENTS_PROBLEMS.md` => voir COMPORTEMENTS_PROBLEMES.md
 
 ## Comportements douteux FIGÉS par les tests (non corrigés, à discuter)
 

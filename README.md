@@ -18,7 +18,8 @@ Ensuite lisez le fichier via le mode "input" et exécutez les cellules pour visu
 Le code principale a été créé par Théo Caroff et amélioré ensuite par de nombreuse personne (voir contributeur).
 
 # Usage de l'IA
-Ces différent code ont initialement été développer sans utilisation d'outils d'IA, des corrections ont ensuite pu être apporté par l'IA, sans être bien tracé.
+Ces différents codes ont initialement été développés sans utilisation d'outils d'IA, des corrections ont ensuite pu être apporté par l'IA, sans être bien tracé.
+L'ensemble des tests fonctionnant avec pytest est généré par le modèle GLM 5.3 flash sur l'infrastructure de Mistral.
 
 
 # Licence

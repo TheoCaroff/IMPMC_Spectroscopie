@@ -41,8 +41,12 @@ except ImportError:
     _fd.askdirectory = lambda *a, **k: "."
     _fd.askopenfilename = lambda *a, **k: ""
     _tk.filedialog = _fd
+    _sd = types.ModuleType("tkinter.simpledialog")
+    _sd.askstring = lambda *a, **k: ""
+    _tk.simpledialog = _sd
     sys.modules.setdefault("tkinter", _tk)
     sys.modules.setdefault("tkinter.filedialog", _fd)
+    sys.modules.setdefault("tkinter.simpledialog", _sd)
 
 try:
     import IPython  # noqa: F401
